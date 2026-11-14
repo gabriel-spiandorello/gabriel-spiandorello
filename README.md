@@ -19,7 +19,7 @@
 ---
 
 ### What I do
-- Backend Engineer @ **Nelogica** (APIs, microservices, integrations, performance & observability)
+- Backend Engineer (APIs, microservices, integrations, performance & observability)
 - B.Sc. in Software Engineering — **PUCRS (2025)**
 
 ### Tech I use
