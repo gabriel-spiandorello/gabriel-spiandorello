@@ -13,8 +13,8 @@ Most of my work lives in private company repositories, so here is what it does:
 
 | Product | My part |
 | --- | --- |
-| **Fluencímetro**<br>[App Store](https://apps.apple.com/br/app/id6835511596) · [Google Play](https://play.google.com/store/apps/details?id=com.elefanteletrado.fluencimetro) | Main developer of a reading assessment app, from the first commit to the stores and the web. Students read a text aloud, and the app records the audio and sends it for evaluation. |
-| **Elefante Letrado**<br>[App Store](https://apps.apple.com/br/app/id1192489395) · [Google Play](https://play.google.com/store/apps/details?id=com.elefanteletrado) | Features for a reading platform with 150k monthly active users: an animated year-in-review, EPUB reader settings, text-to-speech and a parent area. |
+| **Fluencímetro**<br>[App Store](https://apps.apple.com/br/app/id6835511596)<br>[Google Play](https://play.google.com/store/apps/details?id=com.elefanteletrado.fluencimetro) | Main developer of a reading assessment app, from the first commit to the stores and the web. Students read a text aloud, and the app records the audio and sends it for evaluation. |
+| **Elefante Letrado**<br>[App Store](https://apps.apple.com/br/app/id1192489395)<br>[Google Play](https://play.google.com/store/apps/details?id=com.elefanteletrado) | Features for a reading platform with 150k monthly active users: an animated year-in-review, EPUB reader settings, text-to-speech and a parent area. |
 | **Publisher retrospective**<br>Flutter web | Main developer of a story-style web app that shows book publishers their yearly results with animation and video. |
 | **Payments and licensing APIs**<br>Nelogica | Cut response time from about 2.0 s to 200-300 ms with Redis and better SQL reads. Integrated card, PIX and bank slip providers. |
 
